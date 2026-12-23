@@ -1,164 +1,239 @@
-<!-- Profile Header / Greeting -->
-<h1 align="center">Hi 👋, I'm Spanan Kolhe</h1>
-<p align="center">A passionate Python, Cloud & DevOps Practitioner from India</p>
+
+<!-- ================= PROFILE HEADER ================= -->
+
+<h1 align="center">Hi 👋, I'm Spandan Kolhe</h1>
+
+<h3 align="center">Cloud & DevOps Engineer | AWS Certified | Python Developer</h3>
 
 <p align="center">
-  <a href="https://spandankolhe.github.io/portfolio/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Site-blue?style=for-the-badge&logo=Google-Chrome&logoColor=white" alt="Portfolio" />
+  Passionate about Cloud Computing, DevOps Automation, Infrastructure as Code,
+  Python Development and Cloud Security.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/spandankolhe/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-334155?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/spandankolhe">
+    <img src="https://img.shields.io/badge/GitHub-Follow-334155?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
 
+---
 
-<!-- Quick Profile Stats (Optional Badge) -->
-<p align="center">
-  <!-- Profile Views -->
+## 👨‍💻 About Me
 
-  <!-- Technology / Skill Badges -->
-  <img src="https://img.shields.io/badge/Cloud-AWS-orange?style=flat-square&logo=aws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/GitHub-GitHub-black?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/DevOps-DevOps-blue?style=flat-square&logo=appveyor&logoColor=white" alt="DevOps" />
-  <img src="https://img.shields.io/badge/Python-Python-blue?style=flat-square&logo=python&logoColor=white" alt="Python" />
+- 🎓 MCA Student at Savitribai Phule Pune University.
+- ☁️ AWS Certified Solutions Architect – Associate.
+- 🏅 AWS Certified Cloud Practitioner.
+- ⚙️ Interested in Cloud Computing, DevOps Engineering and Infrastructure Automation.
+- 🐳 Hands-on practice with Docker, Kubernetes, Jenkins and Terraform.
+- 🔐 Interested in Cloud Security, IAM, Threat Detection and Infrastructure Protection.
+- 💻 Working with Python, Linux, AWS and CI/CD technologies.
+- 🚀 Continuously learning through hands-on projects and practical implementations.
+
+---
+
+## 🛠️ Technical Skills
+
+### 💻 Programming & Development
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-334155?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-334155?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/HTML5-334155?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-334155?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-334155?style=for-the-badge&logo=mysql&logoColor=white"/>
 </p>
-<h1  align="center">Internship Projects</h1>
-<div align="center">
-<table width="90%" style="border-collapse: collapse; font-size:16px; text-align:center;" border="1" cellpadding="12">
+
+### ☁️ Cloud Platforms & Services
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Amazon_AWS-334155?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Microsoft_Azure-334155?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+  <img src="https://img.shields.io/badge/EC2-334155?style=for-the-badge&logo=amazonec2&logoColor=white"/>
+  <img src="https://img.shields.io/badge/S3-334155?style=for-the-badge&logo=amazons3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VPC-334155?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Lambda-334155?style=for-the-badge&logo=awslambda&logoColor=white"/>
+  <img src="https://img.shields.io/badge/RDS-334155?style=for-the-badge&logo=amazonrds&logoColor=white"/>
+  <img src="https://img.shields.io/badge/DynamoDB-334155?style=for-the-badge&logo=amazondynamodb&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CloudFront-334155?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Route_53-334155?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CloudWatch-334155?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+</p>
+
+### 🔐 Cloud Security
+
+<p align="left">
+  <img src="https://img.shields.io/badge/IAM-334155?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/KMS-334155?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GuardDuty-334155?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS_WAF-334155?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CloudTrail-334155?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+</p>
+
+### ⚙️ DevOps & Infrastructure Automation
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Docker-334155?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kubernetes-334155?style=for-the-badge&logo=kubernetes&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Jenkins-334155?style=for-the-badge&logo=jenkins&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Terraform-334155?style=for-the-badge&logo=terraform&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Ansible-334155?style=for-the-badge&logo=ansible&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-334155?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-334155?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitLab-334155?style=for-the-badge&logo=gitlab&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub_Actions-334155?style=for-the-badge&logo=githubactions&logoColor=white"/>
+</p>
+
+### 🐧 Operating Systems & Monitoring
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Linux-334155?style=for-the-badge&logo=linux&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Bash-334155?style=for-the-badge&logo=gnubash&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Nginx-334155?style=for-the-badge&logo=nginx&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Prometheus-334155?style=for-the-badge&logo=prometheus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Grafana-334155?style=for-the-badge&logo=grafana&logoColor=white"/>
+</p>
+
+---
+
+## 🚀 Projects & Practices
+
+### ☁️ Cloud & AWS Projects
+
+<table width="100%" border="1" cellpadding="10" cellspacing="0">
   <thead>
     <tr>
-      <th>Domain</th>
-      <th>Skills/Tools</th>
-      <th>Projects</th>
+      <th align="left">Project</th>
+      <th align="left">Technologies</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>Cloud</td>
-      <td>AWS</td>
-      <td>
-        <a href="https://github.com/spandankolhe/Aws-Beanstalk-Rds-Ec2-Project">Using AWS Elastic Beanstalk to Set Up RDS and Access It from an EC2 
-Instance</a><br>
-      </td>
+      <td><a href="https://github.com/spandankolhe/3TierArchitectureWithS3-Cdn"><b>AWS Three-Tier Architecture</b></a></td>
+      <td>AWS, VPC, EC2, ALB, Auto Scaling, RDS, S3, CloudFront</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/spandankolhe/Secure-Serverless-Personal-File-Sharing-System"><b>Secure Serverless Personal File Sharing System</b></a></td>
+      <td>AWS Lambda, S3, API Gateway, Python</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/spandankolhe/Aws-Beanstalk-Rds-Ec2-Project"><b>AWS Elastic Beanstalk with RDS and EC2</b></a></td>
+      <td>AWS Elastic Beanstalk, RDS, EC2</td>
     </tr>
   </tbody>
 </table>
-</div>
-<h1 align="center">Daily projects</h1>
-<!-- Skills and Projects Table -->
-<div align="center">
-<table style="width:90%; border-collapse: collapse; font-size:16px; text-align:center;" border="1" cellpadding="12">
+
+### ⚙️ DevOps, CI/CD & Infrastructure Automation
+
+<table width="100%" border="1" cellpadding="10" cellspacing="0">
   <thead>
     <tr>
-      <th>Domain</th>
-      <th>Skills/Tools</th>
-      <th>Projects</th>
+      <th align="left">Project</th>
+      <th align="left">Technologies</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>Docker</td>
-      <td>Docker, Ec2</td>
-      <td>
-        <a href="https://github.com/spandankolhe/docker-three-tier-app/">Dockerized Three-Tier Web Application</a><br>
-      </td>
+      <td><a href="https://github.com/spandankolhe/Terraform-Jenkins-Ec2-Jarvis-Desktop-Voice-Assistant"><b>Terraform + Jenkins – Python Web App Deployment</b></a></td>
+      <td>Terraform, Jenkins, GitHub, AWS EC2, Python</td>
     </tr>
     <tr>
-      <td>Cloud</td>
-      <td>AWS</td>
-      <td>
-        <a href="https://github.com/spandankolhe/3TierArchitectureWithS3-Cdn">AWS 3-Tier Architecture Project</a><br>
-      </td>
-    </tr>
-     <tr>
-      <td>Cloud</td>
-      <td>AWS</td>
-      <td>
-        <a href="https://github.com/spandankolhe/Secure-Serverless-Personal-File-Sharing-System">Secure Serverless Personal File Sharing System</a><br>
-      </td>
-    </tr>
-     <tr>
-      <td>DevOps</td>
-      <td>Terraform,Jenkins, Github & EC2</td>
-      <td>
-        <a href="https://github.com/spandankolhe/Terraform-Jenkins-Ec2-Jarvis-Desktop-Voice-Assistant">Terraform-Based AWS EC2 Deployment with Jenkins Automation(Python webApp)</a><br>
-     </tr>           
-        <td>DevOps</td>
-      <td>Terraform,Jenkins, Github & EC2</td>
-      <td>
-        <a href="https://github.com/spandankolhe/Static-Web-deployment-Terraform-Jenkins-Github-Ec2">Terraform-Based AWS EC2 Deployment with Jenkins Automation(Static Website)</a><br>
-     </tr> 
-        <tr>
-      <td>Git & Github</td>
-      <td>Git & Github </td>
-      <td>
-        <a href="https://github.com/spandankolhe/GitBranchingProject">Git Branching Workflow</a><br>
-    </tr>
-     <tr>
-      <td>Github & Gitlab</td>
-      <td>Github & Gitlab</td>
-      <td>
-        <a href="https://github.com/spandankolhe/miroring-miniproject">GitHub Repository Mirroring</a><br>
+      <td><a href="https://github.com/spandankolhe/Static-Web-deployment-Terraform-Jenkins-Github-Ec2"><b>Terraform + Jenkins – Static Website Deployment</b></a></td>
+      <td>Terraform, Jenkins, GitHub, AWS EC2</td>
     </tr>
     <tr>
-      <td>CICD</td>
-      <td>Jenkins, Github & EC2</td>
-      <td>
-        <a href="https://github.com/spandankolhe/nodejs-app-CICD">CI/CD Automation for Node.js Application</a><br>
+      <td><a href="https://github.com/spandankolhe/nodejs-app-CICD"><b>Node.js Application CI/CD Pipeline</b></a></td>
+      <td>Jenkins, GitHub, Node.js, AWS EC2</td>
     </tr>
-    <td>Python</td>
-      <td>Functions, Random</td>
-      <td>
-        <a href="https://github.com/spandankolhe/JumbledWordsGame">Word Jumble Game </a><br>
-      </td>
-      </tr>
-      <td>Python</td>
-      <td>Matrix, Exception handling</td>
-      <td>
-        <a href="https://github.com/spandankolhe/MagicSquareGenerator-Python">Magic Square Generator </a><br>
-      </td>
-       </tr>
-      <td>Python</td>
-      <td>List,Random</td>
-      <td>
-        <a href="https://github.com/spandankolhe/Spot-the-Similar-Symbol-Game-Python">Spot the Similar Symbol Game</a><br>
-      </td>
-    
+    <tr>
+      <td><a href="https://github.com/spandankolhe/miroring-miniproject"><b>GitHub Repository Mirroring</b></a></td>
+      <td>GitHub, GitLab</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/spandankolhe/GitBranchingProject"><b>Git Branching Workflow</b></a></td>
+      <td>Git, GitHub</td>
+    </tr>
   </tbody>
 </table>
-</div>
-<!-- About / Short Bio Section -->
 
+### 🐳 Containerization & Orchestration
 
+<table width="100%" border="1" cellpadding="10" cellspacing="0">
+  <thead>
+    <tr>
+      <th align="left">Project</th>
+      <th align="left">Technologies</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://github.com/spandankolhe/docker-three-tier-app"><b>Dockerized Three-Tier Web Application</b></a></td>
+      <td>Docker, AWS EC2</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/spandankolhe/Docker_projects"><b>Docker Practical Projects</b></a></td>
+      <td>Docker, Dockerfile, Volumes, Networking</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/spandankolhe/kubernets-files"><b>Kubernetes Practical Exercises</b></a></td>
+      <td>Kubernetes, YAML, Pods, Deployments, Services</td>
+    </tr>
+  </tbody>
+</table>
 
-<!-- Update all href links and usernames with your details -->
+### 🐍 Python & Development Projects
 
+<table width="100%" border="1" cellpadding="10" cellspacing="0">
+  <thead>
+    <tr>
+      <th align="left">Project</th>
+      <th align="left">Concepts</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://github.com/spandankolhe/JumbledWordsGame"><b>Word Jumble Game</b></a></td>
+      <td>Python, Functions, Random</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/spandankolhe/MagicSquareGenerator-Python"><b>Magic Square Generator</b></a></td>
+      <td>Python, Matrices, Exception Handling</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/spandankolhe/Spot-the-Similar-Symbol-Game-Python"><b>Spot the Similar Symbol Game</b></a></td>
+      <td>Python, Lists, Random</td>
+    </tr>
+  </tbody>
+</table>
 
+---
 
+## 🏆 Certifications & Achievements
 
+- ☁️ **AWS Certified Solutions Architect – Associate (SAA-C03)**
+- ☁️ **AWS Certified Cloud Practitioner (CLF-C02)**
+- 🥇 **NPTEL Cloud Computing:** Elite + Gold | Top 5% of Learners.
+- 🥇 **NPTEL Python:** Elite + Gold | College Topper.
 
+---
 
+## 🤝 Connect With Me
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/spandankolhe/">
+    <img src="https://img.shields.io/badge/LinkedIn-Spandan%20Kolhe-334155?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/spandankolhe">
+    <img src="https://img.shields.io/badge/GitHub-spandankolhe-334155?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
 
+<p align="center">
+  <b>Thanks for visiting my GitHub profile!</b>
+</p>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<p align="center">
+  <i>Learning continuously | Building practically | Growing professionally</i>
+</p>
